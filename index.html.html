@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afritha F | Student Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#131a2e;--text:#f4f6ff;--muted:#b6bfd8;--accent:#8b9cff;--accent2:#62e6c5;--line:#28324d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 5%,#202b50 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+.wrap{width:min(1000px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.4px}.nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.92rem}
+.hero{padding:75px 0 55px}.eyebrow{color:var(--accent2);text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.08;margin:14px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:650px;color:var(--muted);font-size:1.08rem}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:11px 17px;border-radius:12px;text-decoration:none;font-weight:700}.primary{background:var(--accent);color:#0b1020}.secondary{border:1px solid var(--line);color:var(--text)}
+section{padding:35px 0}h2{font-size:1.65rem;margin:0 0 18px}.sub{color:var(--muted);margin-top:-8px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:linear-gradient(145deg,#161f37,#11182a);border:1px solid var(--line);border-radius:18px;padding:20px}.card h3{margin:0 0 8px}.card p,.card li{color:var(--muted)}.pill{display:inline-block;font-size:.76rem;padding:4px 9px;border:1px solid #3a496b;border-radius:20px;color:var(--accent2);margin-bottom:10px}.list{padding-left:20px;margin:8px 0}.about{color:var(--muted);max-width:780px}.footer{padding:30px 0 45px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;margin-top:25px}
+a{overflow-wrap:anywhere}.card a{color:var(--accent2)}@media(max-width:600px){.nav{align-items:flex-start;gap:10px;flex-direction:column}.nav a{margin:0 12px 0 0}.hero{padding-top:50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <div class="brand">AFRITHA F <span style="color:var(--accent)">/ PORTFOLIO</span></div>
+  <nav><a href="#about">About</a><a href="#projects">Project</a><a href="#certifications">Certifications</a><a href="#activities">Activities</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">First-year CSE student · Learner · Builder</div>
+  <h1>Hi, I'm <span>Afritha F.</span></h1>
+  <p>I'm a Computer Science and Engineering student interested in building practical digital solutions, learning new technologies, and exploring creative and community-focused activities.</p>
+  <div class="buttons">
+    <a class="btn primary" href="#projects">Explore my work</a>
+    <a class="btn secondary" href="https://github.com/afrithaf119" target="_blank" rel="noopener">Visit GitHub ↗</a>
+  </div>
+</section>
+<section id="about">
+  <h2>About me</h2>
+  <p class="about">I am a first-year CSE student developing my skills through project work, certifications, workshops, and college activities. I enjoy combining technology with real-world problem solving and creative work.</p>
+  <div class="grid">
+    <article class="card"><span class="pill">Education</span><h3>Computer Science & Engineering</h3><p>First-year undergraduate student</p></article>
+    <article class="card"><span class="pill">Interests</span><h3>Technology + Creativity</h3><p>Web development, project building, video editing, poster design, and community service.</p></article>
+  </div>
+</section>
+<section id="projects">
+  <h2>Featured project</h2>
+  <article class="card">
+    <span class="pill">STRIDE · Approved by Skilling Officer</span>
+    <h3>KeepWise</h3>
+    <p><strong>Digital Warranty, Receipt &amp; Maintenance Tracker</strong></p>
+    <p>KeepWise is a web-based prototype designed to help users organize purchased products, warranty information, receipts, and maintenance dates in one place.</p>
+    <p><strong>Technologies:</strong> React.js, JavaScript, CSS, Vite</p>
+    <p><a href="https://github.com/afrithaf119" target="_blank" rel="noopener">View my GitHub profile for project work ↗</a></p>
+  </article>
+</section>
+<section id="certifications">
+  <h2>Certifications &amp; learning</h2>
+  <p class="sub">Certificates and learning experiences completed.</p>
+  <div class="grid">
+    <article class="card"><span class="pill">IBM</span><h3>IBM Course Certificate</h3><p>Course completion certificate.</p></article>
+    <article class="card"><span class="pill">MATLAB</span><h3>MATLAB Courses</h3><p>Two MATLAB course completion certificates.</p></article>
+    <article class="card"><span class="pill">AI</span><h3>AI Essentials e-Counsel</h3><p>Course completion certificate.</p></article>
+    <article class="card"><span class="pill">First Aid</span><h3>CPR Certification</h3><p>CPR training certificate.</p></article>
+  </div>
+</section>
+<section id="activities">
+  <h2>Activities &amp; recognition</h2>
+  <div class="grid">
+    <article class="card"><span class="pill">Project Expo</span><h3>CIIED Project Expo</h3><p>Participation certificate(s) for project expo activities.</p></article>
+    <article class="card"><span class="pill">Sangamam</span><h3>Video Editing &amp; Poster Editing</h3><p>Certificates related to video editing and poster editing sessions.</p></article>
+    <article class="card"><span class="pill">Community</span><h3>NSS Activity</h3><p>Participated in a college NSS activity.</p></article>
+    <article class="card"><span class="pill">Innovation</span><h3>IEEE Ideation Arena</h3><p>Participated in IEEE Ideation Arena.</p></article>
+  </div>
+</section>
+<section id="contact">
+  <h2>Connect</h2>
+  <div class="card"><p>I'm open to learning opportunities, student projects, and collaborative activities.</p><p><strong>GitHub:</strong> <a href="https://github.com/afrithaf119" target="_blank" rel="noopener">github.com/afrithaf119</a></p><p><strong>LinkedIn:</strong> Add your LinkedIn profile URL here when ready.</p></div>
+</section>
+</main>
+<footer class="footer">© Afritha F · Student Portfolio</footer>
+</div>
+</body>
+</html>
